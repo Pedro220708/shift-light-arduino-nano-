@@ -10,7 +10,7 @@ void setup() {
 }
 
 void loop() {
-  rpm = analogRead(A7); // simula leitura de RPM (0-1023)
+  rpm = analogRead(A7); // simula leitura de RPM (0-12000)
   int ledsOn = map(rpm, 0, 12000, 0, NUM_LEDS);
 
   for(int i=0; i<NUM_LEDS; i++){
